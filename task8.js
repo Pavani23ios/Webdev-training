@@ -1,0 +1,11 @@
+let arr = [23, 56, 34]
+console.log(arr.length)
+arr.push(45)
+console.log(arr)
+arr.pop()
+console.log(arr)
+arr.unshift(89)
+console.log(arr)
+arr.shift(89)
+console.log(arr)
+console.log(arr.indexOf(23))
